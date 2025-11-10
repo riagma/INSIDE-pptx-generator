@@ -124,7 +124,7 @@ def slide_portada(prs):
     band.line.fill.background()
 
     # Título
-    tx = s.shapes.add_textbox(Inches(0.6), Inches(0.4), w - Inches(1.2), Inches(0.9))
+    tx = s.shapes.add_textbox(Inches(0.6), Inches(0.15), w - Inches(1.2), Inches(0.9))
     tf = tx.text_frame
     tf.clear()
     p = tf.paragraphs[0]
